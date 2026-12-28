@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Set up repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
       - name: Query GraphQL API
         uses: octokit/graphql-action@v2.x
         id: get_latest_prs
